@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-13T09:19:47.886259+00:00",
-    "dataAsOf": "2026-12-13",
+    "generatedAt": "2026-12-14T09:43:01.953588+00:00",
+    "dataAsOf": "2026-12-14",
     "supportedPairs": [
       "USD/KRW",
       "JPY/KRW",
@@ -22,7 +22,7 @@
       "five_day_change_explanation": "5거래일 전보다 환율의 예상 움직임 폭이 커졌습니다.",
       "spot_rate": 1441.1,
       "estimated_monthly_move_rate": 45.35,
-      "data_age_days": 136,
+      "data_age_days": 137,
       "is_stale": true,
       "is_proxy": true,
       "source": "stochvol SV 기반 프록시",
@@ -43,7 +43,7 @@
       "five_day_change_explanation": "5거래일 전과 비교해 환율의 예상 움직임 폭은 비슷한 수준입니다.",
       "spot_rate": 9.0213,
       "estimated_monthly_move_rate": 0.24,
-      "data_age_days": 136,
+      "data_age_days": 137,
       "is_stale": true,
       "is_proxy": true,
       "source": "stochvol SV 기반 프록시",
@@ -61,7 +61,7 @@
       "five_day_change_explanation": "5거래일 전과 비교해 환율의 예상 움직임 폭은 비슷한 수준입니다.",
       "spot_rate": 1661.16,
       "estimated_monthly_move_rate": 40.25,
-      "data_age_days": 136,
+      "data_age_days": 137,
       "is_stale": true,
       "is_proxy": true,
       "source": "stochvol SV 기반 프록시",
@@ -69,7 +69,7 @@
     }
   },
   "macro": {
-    "computed_at": "2026-12-13T09:19:47.654435",
+    "computed_at": "2026-12-14T09:43:01.831777",
     "rate_diffs": {
       "USD/KRW": {
         "한국_기준금리": 3.25,
@@ -93,9 +93,9 @@
     },
     "fx_technical": {
       "USD/KRW": {
-        "latest_close": 1323.7,
-        "ma5": 1319.136,
-        "ma20": 1329.242,
+        "latest_close": 1326.8,
+        "ma5": 1319.756,
+        "ma20": 1329.397,
         "ma_signal": "단기 하락추세(5일선<20일선)",
         "pivot": 1327.637,
         "resistance_r1": 1333.503,
@@ -103,23 +103,23 @@
         "position_vs_pivot": "피벗 하단(약세권)"
       },
       "JPY/KRW": {
-        "latest_close": 8.206,
-        "ma5": 8.189,
-        "ma20": 8.312,
+        "latest_close": 8.176,
+        "ma5": 8.187,
+        "ma20": 8.304,
         "ma_signal": "단기 하락추세(5일선<20일선)",
-        "pivot": 8.197,
-        "resistance_r1": 8.228,
-        "support_s1": 8.145,
-        "position_vs_pivot": "피벗 상단(강세권)"
+        "pivot": 8.221,
+        "resistance_r1": 8.245,
+        "support_s1": 8.183,
+        "position_vs_pivot": "피벗 하단(약세권)"
       },
       "EUR/KRW": {
-        "latest_close": 1428.44,
-        "ma5": 1428.552,
-        "ma20": 1448.851,
+        "latest_close": 1427.4,
+        "ma5": 1429.12,
+        "ma20": 1446.667,
         "ma_signal": "단기 하락추세(5일선<20일선)",
-        "pivot": 1433.377,
-        "resistance_r1": 1438.303,
-        "support_s1": 1429.103,
+        "pivot": 1430.983,
+        "resistance_r1": 1434.257,
+        "support_s1": 1425.167,
         "position_vs_pivot": "피벗 하단(약세권)"
       }
     },
@@ -194,10 +194,10 @@
         "trend": "데이터없음"
       },
       "VIX": {
-        "latest": 23.25,
-        "latest_date": "2026-12-11",
-        "prev": 26.23,
-        "change": -2.98,
+        "latest": 22.78,
+        "latest_date": "2026-12-14",
+        "prev": 23.25,
+        "change": -0.47,
         "trend": "하락"
       },
       "미국국채10년물_야후": {
@@ -208,25 +208,25 @@
         "trend": "하락"
       },
       "유가_WTI": {
-        "latest": 77.2,
-        "latest_date": "2026-12-11",
-        "prev": 81.91,
-        "change": -4.71,
-        "trend": "하락"
+        "latest": 77.9,
+        "latest_date": "2026-12-14",
+        "prev": 77.2,
+        "change": 0.7,
+        "trend": "상승"
       },
       "코스피_지수": {
-        "latest": 5064.3198,
-        "latest_date": "2026-12-11",
-        "prev": 5351.0898,
-        "change": -286.77,
-        "trend": "하락"
+        "latest": 5131.2402,
+        "latest_date": "2026-12-14",
+        "prev": 5064.3198,
+        "change": 66.9204,
+        "trend": "상승"
       },
       "KRX100_대용_ETF": {
-        "latest": 51775.0,
-        "latest_date": "2026-12-11",
-        "prev": 58780.0,
-        "change": -7005.0,
-        "trend": "하락"
+        "latest": 52955.0,
+        "latest_date": "2026-12-14",
+        "prev": 51775.0,
+        "change": 1180.0,
+        "trend": "상승"
       },
       "외국인_코스피_순매수": {
         "latest": null,
@@ -235,10 +235,10 @@
         "trend": "데이터없음"
       },
       "구글트렌드_환율관심도": {
-        "latest": 14.5,
+        "latest": 22.5,
         "latest_date": "2026-12-13",
         "prev": 26.5,
-        "change": -12.0,
+        "change": -4.0,
         "trend": "하락"
       }
     },
