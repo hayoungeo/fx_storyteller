@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-14T09:43:01.953588+00:00",
-    "dataAsOf": "2026-12-14",
+    "generatedAt": "2026-12-15T15:38:37.724494+00:00",
+    "dataAsOf": "2026-12-15",
     "supportedPairs": [
       "USD/KRW",
       "JPY/KRW",
@@ -22,7 +22,7 @@
       "five_day_change_explanation": "5거래일 전보다 환율의 예상 움직임 폭이 커졌습니다.",
       "spot_rate": 1441.1,
       "estimated_monthly_move_rate": 45.35,
-      "data_age_days": 137,
+      "data_age_days": 138,
       "is_stale": true,
       "is_proxy": true,
       "source": "stochvol SV 기반 프록시",
@@ -43,7 +43,7 @@
       "five_day_change_explanation": "5거래일 전과 비교해 환율의 예상 움직임 폭은 비슷한 수준입니다.",
       "spot_rate": 9.0213,
       "estimated_monthly_move_rate": 0.24,
-      "data_age_days": 137,
+      "data_age_days": 138,
       "is_stale": true,
       "is_proxy": true,
       "source": "stochvol SV 기반 프록시",
@@ -61,7 +61,7 @@
       "five_day_change_explanation": "5거래일 전과 비교해 환율의 예상 움직임 폭은 비슷한 수준입니다.",
       "spot_rate": 1661.16,
       "estimated_monthly_move_rate": 40.25,
-      "data_age_days": 137,
+      "data_age_days": 138,
       "is_stale": true,
       "is_proxy": true,
       "source": "stochvol SV 기반 프록시",
@@ -69,7 +69,7 @@
     }
   },
   "macro": {
-    "computed_at": "2026-12-14T09:43:01.831777",
+    "computed_at": "2026-12-15T15:38:37.550975",
     "rate_diffs": {
       "USD/KRW": {
         "한국_기준금리": 3.25,
@@ -78,9 +78,9 @@
         "해석": "한국 금리가 더 낮음"
       },
       "JPY/KRW": {
-        "한국_기준금리": 3.0,
+        "한국_기준금리": 3.25,
         "일본_기준금리": 1.25,
-        "금리차_pp": 1.75,
+        "금리차_pp": 2.0,
         "해석": "한국 금리가 더 높음",
         "source": "BIS weekly features"
       },
@@ -93,43 +93,43 @@
     },
     "fx_technical": {
       "USD/KRW": {
-        "latest_close": 1326.8,
-        "ma5": 1319.756,
-        "ma20": 1329.397,
+        "latest_close": 1340.74,
+        "ma5": 1324.866,
+        "ma20": 1329.477,
         "ma_signal": "단기 하락추세(5일선<20일선)",
-        "pivot": 1327.637,
-        "resistance_r1": 1333.503,
-        "support_s1": 1320.043,
-        "position_vs_pivot": "피벗 하단(약세권)"
+        "pivot": 1322.977,
+        "resistance_r1": 1328.073,
+        "support_s1": 1318.223,
+        "position_vs_pivot": "피벗 상단(강세권)"
       },
       "JPY/KRW": {
-        "latest_close": 8.176,
-        "ma5": 8.187,
-        "ma20": 8.304,
+        "latest_close": 8.255,
+        "ma5": 8.206,
+        "ma20": 8.299,
         "ma_signal": "단기 하락추세(5일선<20일선)",
-        "pivot": 8.221,
-        "resistance_r1": 8.245,
-        "support_s1": 8.183,
-        "position_vs_pivot": "피벗 하단(약세권)"
+        "pivot": 8.187,
+        "resistance_r1": 8.213,
+        "support_s1": 8.172,
+        "position_vs_pivot": "피벗 상단(강세권)"
       },
       "EUR/KRW": {
-        "latest_close": 1427.4,
-        "ma5": 1429.12,
-        "ma20": 1446.667,
+        "latest_close": 1439.7,
+        "ma5": 1422.992,
+        "ma20": 1443.024,
         "ma_signal": "단기 하락추세(5일선<20일선)",
-        "pivot": 1430.983,
-        "resistance_r1": 1434.257,
-        "support_s1": 1425.167,
-        "position_vs_pivot": "피벗 하단(약세권)"
+        "pivot": 1411.36,
+        "resistance_r1": 1402.59,
+        "support_s1": 1391.06,
+        "position_vs_pivot": "피벗 상단(강세권)"
       }
     },
     "other_indicators": {
       "미국_국채10년물": {
-        "latest": 4.93,
-        "latest_date": "2026-12-10",
-        "prev": 4.92,
-        "change": 0.01,
-        "trend": "상승"
+        "latest": 4.88,
+        "latest_date": "2026-12-11",
+        "prev": 4.93,
+        "change": -0.05,
+        "trend": "하락"
       },
       "미국_CPI": {
         "latest": 337.196,
@@ -174,10 +174,10 @@
         "trend": "상승"
       },
       "한국_GDP성장률": {
-        "latest": 600405700.0,
-        "latest_date": "2026-04-01",
-        "prev": 596692800.0,
-        "change": 3712900.0,
+        "latest": 606848300.0,
+        "latest_date": "2026-07-01",
+        "prev": 600474900.0,
+        "change": 6373400.0,
         "trend": "상승"
       },
       "한국_CPI": {
@@ -194,39 +194,39 @@
         "trend": "데이터없음"
       },
       "VIX": {
-        "latest": 22.78,
-        "latest_date": "2026-12-14",
-        "prev": 23.25,
-        "change": -0.47,
-        "trend": "하락"
+        "latest": 24.86,
+        "latest_date": "2026-12-15",
+        "prev": 24.61,
+        "change": 0.25,
+        "trend": "상승"
       },
       "미국국채10년물_야후": {
-        "latest": 4.883,
-        "latest_date": "2026-12-11",
-        "prev": 4.929,
-        "change": -0.046,
-        "trend": "하락"
+        "latest": 4.863,
+        "latest_date": "2026-12-15",
+        "prev": 4.859,
+        "change": 0.004,
+        "trend": "상승"
       },
       "유가_WTI": {
-        "latest": 77.9,
-        "latest_date": "2026-12-14",
-        "prev": 77.2,
-        "change": 0.7,
-        "trend": "상승"
+        "latest": 76.56,
+        "latest_date": "2026-12-15",
+        "prev": 77.52,
+        "change": -0.96,
+        "trend": "하락"
       },
       "코스피_지수": {
-        "latest": 5131.2402,
-        "latest_date": "2026-12-14",
-        "prev": 5064.3198,
-        "change": 66.9204,
-        "trend": "상승"
+        "latest": NaN,
+        "latest_date": "2026-12-15",
+        "prev": 5131.2402,
+        "change": NaN,
+        "trend": "보합"
       },
       "KRX100_대용_ETF": {
-        "latest": 52955.0,
-        "latest_date": "2026-12-14",
-        "prev": 51775.0,
-        "change": 1180.0,
-        "trend": "상승"
+        "latest": 50095.0,
+        "latest_date": "2026-12-15",
+        "prev": 52955.0,
+        "change": -2860.0,
+        "trend": "하락"
       },
       "외국인_코스피_순매수": {
         "latest": null,
@@ -235,10 +235,10 @@
         "trend": "데이터없음"
       },
       "구글트렌드_환율관심도": {
-        "latest": 22.5,
+        "latest": 23.5,
         "latest_date": "2026-12-13",
-        "prev": 26.5,
-        "change": -4.0,
+        "prev": 25.5,
+        "change": -2.0,
         "trend": "하락"
       }
     },
@@ -246,44 +246,44 @@
       "latest_week": "2026-12-11",
       "row_count": 1441,
       "usd_krw": {
-        "latest": 1318.956297,
+        "latest": 1322.2386,
         "prev": 1319.850014,
-        "change": -0.893717,
-        "trend": "하락"
+        "change": 2.388586,
+        "trend": "상승"
       },
       "usd_jpy": {
-        "latest": 160.658307,
+        "latest": 161.197605,
         "prev": 161.049903,
-        "change": -0.391596,
-        "trend": "하락"
+        "change": 0.147702,
+        "trend": "상승"
       },
       "usd_eur": {
-        "latest": 0.921999,
+        "latest": 0.921234,
         "prev": 0.92584,
-        "change": -0.003841,
+        "change": -0.004606,
         "trend": "하락"
       },
       "jpy_krw": {
-        "latest": 8.209699,
+        "latest": 8.202595,
         "prev": 8.195286,
-        "change": 0.014413,
+        "change": 0.007309,
         "trend": "상승"
       },
       "eur_krw": {
-        "latest": 1430.539835,
+        "latest": 1435.290708,
         "prev": 1425.570308,
-        "change": 4.969527,
+        "change": 9.7204,
         "trend": "상승"
       },
       "us_policy_rate": {
-        "latest": 3.875,
+        "latest": 4.125,
         "prev": 3.875,
-        "change": 0.0,
-        "trend": "보합"
+        "change": 0.25,
+        "trend": "상승"
       },
       "kr_policy_rate": {
-        "latest": 3.0,
-        "prev": 3.0,
+        "latest": 3.25,
+        "prev": 3.25,
         "change": 0.0,
         "trend": "보합"
       },
@@ -325,21 +325,21 @@
       },
       "us_kr_policy_spread": {
         "latest": 0.875,
-        "prev": 0.875,
-        "change": 0.0,
-        "trend": "보합"
+        "prev": 0.625,
+        "change": 0.25,
+        "trend": "상승"
       },
       "us_jp_policy_spread": {
-        "latest": 2.625,
+        "latest": 2.875,
         "prev": 2.625,
-        "change": 0.0,
-        "trend": "보합"
+        "change": 0.25,
+        "trend": "상승"
       },
       "us_ea_policy_spread": {
-        "latest": 1.375,
+        "latest": 1.625,
         "prev": 1.375,
-        "change": 0.0,
-        "trend": "보합"
+        "change": 0.25,
+        "trend": "상승"
       },
       "us_kr_cpi_spread": {
         "latest": 0.918744,
