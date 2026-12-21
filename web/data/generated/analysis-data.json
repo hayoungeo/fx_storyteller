@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-20T00:04:42.510662+00:00",
-    "dataAsOf": "2026-12-20",
+    "generatedAt": "2026-12-21T00:39:29.211252+00:00",
+    "dataAsOf": "2026-12-21",
     "supportedPairs": [
       "USD/KRW",
       "JPY/KRW",
@@ -22,7 +22,7 @@
       "five_day_change_explanation": "5거래일 전보다 환율의 예상 움직임 폭이 커졌습니다.",
       "spot_rate": 1441.1,
       "estimated_monthly_move_rate": 45.35,
-      "data_age_days": 143,
+      "data_age_days": 144,
       "is_stale": true,
       "is_proxy": true,
       "source": "stochvol SV 기반 프록시",
@@ -43,7 +43,7 @@
       "five_day_change_explanation": "5거래일 전과 비교해 환율의 예상 움직임 폭은 비슷한 수준입니다.",
       "spot_rate": 9.0213,
       "estimated_monthly_move_rate": 0.24,
-      "data_age_days": 143,
+      "data_age_days": 144,
       "is_stale": true,
       "is_proxy": true,
       "source": "stochvol SV 기반 프록시",
@@ -61,7 +61,7 @@
       "five_day_change_explanation": "5거래일 전과 비교해 환율의 예상 움직임 폭은 비슷한 수준입니다.",
       "spot_rate": 1661.16,
       "estimated_monthly_move_rate": 40.25,
-      "data_age_days": 143,
+      "data_age_days": 144,
       "is_stale": true,
       "is_proxy": true,
       "source": "stochvol SV 기반 프록시",
@@ -69,7 +69,7 @@
     }
   },
   "macro": {
-    "computed_at": "2026-12-20T00:04:42.354636",
+    "computed_at": "2026-12-21T00:39:29.042164",
     "rate_diffs": {
       "USD/KRW": {
         "한국_기준금리": 3.25,
@@ -93,33 +93,33 @@
     },
     "fx_technical": {
       "USD/KRW": {
-        "latest_close": 1347.0,
-        "ma5": 1340.626,
-        "ma20": 1330.47,
+        "latest_close": 1339.38,
+        "ma5": 1339.102,
+        "ma20": 1330.089,
         "ma_signal": "단기 상승추세(5일선>20일선)",
         "pivot": 1340.957,
         "resistance_r1": 1347.173,
         "support_s1": 1332.583,
-        "position_vs_pivot": "피벗 상단(강세권)"
+        "position_vs_pivot": "피벗 하단(약세권)"
       },
       "JPY/KRW": {
-        "latest_close": 8.291,
-        "ma5": 8.26,
-        "ma20": 8.288,
+        "latest_close": 8.267,
+        "ma5": 8.274,
+        "ma20": 8.279,
         "ma_signal": "단기 하락추세(5일선<20일선)",
-        "pivot": 8.327,
-        "resistance_r1": 8.368,
-        "support_s1": 8.303,
+        "pivot": 8.3,
+        "resistance_r1": 8.347,
+        "support_s1": 8.244,
         "position_vs_pivot": "피벗 하단(약세권)"
       },
       "EUR/KRW": {
-        "latest_close": 1436.39,
-        "ma5": 1425.466,
-        "ma20": 1438.974,
+        "latest_close": 1430.7,
+        "ma5": 1435.148,
+        "ma20": 1436.883,
         "ma_signal": "단기 하락추세(5일선<20일선)",
-        "pivot": 1441.257,
-        "resistance_r1": 1448.133,
-        "support_s1": 1437.333,
+        "pivot": 1437.667,
+        "resistance_r1": 1444.003,
+        "support_s1": 1430.053,
         "position_vs_pivot": "피벗 하단(약세권)"
       }
     },
@@ -208,25 +208,25 @@
         "trend": "상승"
       },
       "유가_WTI": {
-        "latest": 81.25,
-        "latest_date": "2026-12-18",
-        "prev": 81.51,
-        "change": -0.26,
+        "latest": 81.24,
+        "latest_date": "2026-12-20",
+        "prev": 81.25,
+        "change": -0.01,
         "trend": "하락"
       },
       "코스피_지수": {
-        "latest": 5150.48,
-        "latest_date": "2026-12-18",
-        "prev": 5153.6602,
-        "change": -3.1802,
-        "trend": "하락"
+        "latest": 5202.3799,
+        "latest_date": "2026-12-21",
+        "prev": 5150.48,
+        "change": 51.8999,
+        "trend": "상승"
       },
       "KRX100_대용_ETF": {
-        "latest": 53455.0,
-        "latest_date": "2026-12-18",
-        "prev": 53670.0,
-        "change": -215.0,
-        "trend": "하락"
+        "latest": 54675.0,
+        "latest_date": "2026-12-21",
+        "prev": 53455.0,
+        "change": 1220.0,
+        "trend": "상승"
       },
       "외국인_코스피_순매수": {
         "latest": null,
@@ -235,10 +235,10 @@
         "trend": "데이터없음"
       },
       "구글트렌드_환율관심도": {
-        "latest": 0.0,
+        "latest": 18.5,
         "latest_date": "2026-12-20",
-        "prev": 26.5,
-        "change": -26.5,
+        "prev": 26.0,
+        "change": -7.5,
         "trend": "하락"
       }
     },
